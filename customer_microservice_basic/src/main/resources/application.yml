@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: customer-microservice-basic
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  datasource:
+    url: jdbc:mysql://localhost:3306/customerdb
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+app:
+  jwtSecret: mySecretKeyForJWTTokenGenerationAndValidationPurpose12345SecureKeyForCustomerMicroservice
+  jwtExpirationMs: 86400000
+
+logging:
+  level:
+    root: INFO
+    com.wipro: DEBUG
